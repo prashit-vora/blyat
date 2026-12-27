@@ -1,0 +1,8 @@
+.env*
+.venv/
+__pycache__/
+data/
+runs/
+checkpoints/
+*.parquet
+*.safetensors

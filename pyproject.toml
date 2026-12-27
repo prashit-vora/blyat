@@ -1,0 +1,15 @@
+[project]
+name = "gpt2"
+version = "0.1.0"
+requires-python = ">=3.14"
+dependencies = [
+    "numpy>=2.5.4",
+    "pyarrow>=27.0.0",
+    "safetensors>=0.8.0",
+    "tinygrad>=0.14.0",
+    "tokenizers>=0.23.3",
+]
+
+[tool.pyright]
+venvPath = "."
+venv = ".venv"
